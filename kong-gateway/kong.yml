@@ -1,9 +1,0 @@
-_format_version: "3.0"
-
-services:
-  multi-api-service:
-    url: http://host.docker.internal:5000
-    routes:
-      - name: aggregate-route
-        paths:
-          - /aggregate
