@@ -12,7 +12,12 @@ app.use(express.json());
 // Connect DB
 connectDB();
 
-// Routes
+// Root route
+app.get("/", (req, res) => {
+  res.send("Backend is running. Use /aggregate to access the API.");
+});
+
+// API Routes
 app.use("/", require("./routes/aggregateRoutes"));
 
 const PORT = process.env.PORT || 5000;
